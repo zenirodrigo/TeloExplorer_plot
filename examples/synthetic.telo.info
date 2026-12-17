@@ -1,0 +1,25 @@
+# Telomere repeat monomer: CCCTAA
+# Both telomere found: 11
+# Only one telomere found: 7
+# No telomere found: 2
+# Chrid	chrlen	status	leftnum	leftdirection	rightnum	rightdirection
+chr01	78653743	right	0		836	-
+chr02	74528800	no	0		0	
+chr03	73054951	both	1612	+	833	-
+chr04	69900895	right	0		696	-
+chr05	65729636	both	893	+	1584	-
+chr06	64234643	no	0		0	
+chr07	61521845	right	0		1062	-
+chr08	56873436	left	1540	+	0	
+chr09	54474804	both	1094	+	1336	-
+chr10	51397747	both	806	+	1269	-
+chr11	48559995	both	1421	+	914	-
+chr12	45114422	both	897	+	1472	-
+chr13	43609813	left	938	+	0	
+chr14	40996088	both	1341	+	699	-
+chr15	37227892	both	1526	+	890	-
+chr16	34362086	right	0		630	-
+chr17	31066450	left	831	+	0	
+chr18	29325184	both	388	+	466	-
+chr19	24892643	both	1582	+	874	-
+chr20	22937744	both	1627	+	1265	-

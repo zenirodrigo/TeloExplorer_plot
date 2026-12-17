@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use TeloExplorer_plot, please cite this software repository."
+title: TeloExplorer_plot
+type: software
+authors:
+  - family-names: dos Santos
+    given-names: Rodrigo Zeni
+repository-code: https://github.com/zenirodrigo/TeloExplorer_plot
+license: MIT
+abstract: "Publication-style telomere plots from quarTeT TeloExplorer output."
+keywords:
+  - telomere
+  - genome assembly
+  - genome visualization
+  - bioinformatics
